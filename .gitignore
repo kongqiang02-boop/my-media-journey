@@ -1,0 +1,23 @@
+# Windows 系统
+Thumbs.db
+Desktop.ini
+*.lnk
+$RECYCLE.BIN/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+__pycache__/
+
+# 临时文件（过程文件统一放 _tmp/，交付后清理）
+_tmp/
+*.tmp
+*.log
+
+# 敏感信息
+.env
+*.pem
+id_rsa
+id_ed25519
